@@ -47,6 +47,14 @@ packages = ["factorlab"]
 [tool.uv]
 package = true
 
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
 [dependency-groups]
 dev = ["pytest>=8.0", "ruff>=0.4", "mkdocs-material>=9.5"]
 
